@@ -1,0 +1,14 @@
+{
+  "name": "auth-register-service",
+  "version": "1.0.0",
+  "description": "HTTP endpoint POST /auth/register with PostgreSQL persistence",
+  "dependencies": [
+    "boost-beast",
+    "boost-asio",
+    "boost-system",
+    "libpqxx",
+    "nlohmann-json",
+    "libsodium",
+    "spdlog"
+  ]
+}
